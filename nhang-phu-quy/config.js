@@ -9,7 +9,7 @@ window.LADIPAGE_CONFIG = {
 
   // 2. Link Web App Google Apps Script riêng cho Google Sheet Nhang Phú Quý
   // (Dán link https://script.google.com/macros/s/.../exec vào giữa 2 dấu nháy kép bên dưới)
-  GOOGLE_SCRIPT_URL: "",
+  GOOGLE_SCRIPT_URL: "https://script.google.com/macros/s/AKfycbz2QUHoBGqYqR2sNXzzTlcuwzZa38BZvsOp4HWa7aHNTm63BYuxtualmme0cVuuq0dBEw/exec",
 
   // 3. Thông tin liên hệ Shop
   SHOP_NAME: "Đồ gia dụng xinh",
