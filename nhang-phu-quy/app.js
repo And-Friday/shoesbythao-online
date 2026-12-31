@@ -321,6 +321,19 @@
 
       if (!stateSel || !districtSel || !wardSel) return;
 
+      // Tự động nạp 63 Tỉnh/Thành từ location.vn.min.js nếu thẻ select chưa có options sẵn
+      if (stateSel.options.length <= 1) {
+        const states = Object.values(vnData).sort(function (a, b) {
+          return a.name.localeCompare(b.name, "vi");
+        });
+        states.forEach(function (st) {
+          const opt = document.createElement("option");
+          opt.value = st.id + ":" + st.name;
+          opt.textContent = st.name;
+          stateSel.appendChild(opt);
+        });
+      }
+
       stateSel.addEventListener("change", function () {
         const stateId = (stateSel.value || "").split(":")[0];
         districtSel.innerHTML = '<option value="">Quận/huyện</option>';
