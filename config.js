@@ -8,7 +8,7 @@ window.LADIPAGE_CONFIG = {
 
   // 2. Link Web App Google Apps Script để tự động đổ đơn hàng về Google Sheet
   // (Dán link https://script.google.com/macros/s/.../exec vào giữa 2 dấu nháy kép bên dưới)
-  GOOGLE_SCRIPT_URL: "",
+  GOOGLE_SCRIPT_URL: "https://script.google.com/macros/s/AKfycbwu2_gMpIoRRTh8osdpWuoVfM8JhGvbzyEXh9-gYn3AU994XJ9qxOzf-RW6WG7eSwYq/exec",
 
   // 3. Thông tin liên hệ Shop
   SHOP_NAME: "Đồ gia dụng xinh",
